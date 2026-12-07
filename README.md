@@ -16,7 +16,7 @@ Live: https://hussainclinic.pages.dev
 
 | Project | What it is | Tech |
 |---|---|---|
-| [path-optimization-AI](https://github.com/ayeshasaleem1444-droid/path-optimization-AI) | Live Lahore route planner for any start and destination — ML travel-time prediction in progress | Flask · OSRM · Nominatim · Leaflet |
+| [path-optimization-AI](https://github.com/ayeshasaleem1444-droid/path-optimization-AI) | Live Lahore route planner for any start and destination — ML travel-time prediction model trained (MAE 1.65 min); /predict wiring in progress | Flask · OSRM · Nominatim · Leaflet |
 | [fastapi_postgresql](https://github.com/ayeshasaleem1444-droid/fastapi_postgresql) | Item-management REST API with validated request/response schemas | FastAPI · PostgreSQL · SQLAlchemy |
 | [FullStackTODO](https://github.com/ayeshasaleem1444-droid/FullStackTODO) | Full-stack to-do app | React (Vite) · FastAPI · PostgreSQL |
 | [phishing-detector](https://github.com/ayeshasaleem1444-droid/phishing-detector) | ML classifier that flags phishing URLs | Python · Machine Learning |
