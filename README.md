@@ -36,8 +36,8 @@ Live: https://hussainclinic.pages.dev
 ## Currently
 
 - AI Engineering from Scratch
-- Building an ML travel-time prediction model for the Lahore route planner
-- Daily pandas + NumPy practice, committed the same day
+- ML travel-time model trained for the Lahore route planner (Random Forest, MAE 1.65 min vs OSRM 6.12) — now wiring /predict into the Flask app
+- Daily pandas + NumPy practice — Day 11 done, Day 12 today (unique() / value_counts())
 
 ## Open to
 
